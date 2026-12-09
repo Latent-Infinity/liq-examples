@@ -388,7 +388,7 @@ def _aggregate_for_sim(df: pl.DataFrame, timeframe: str) -> pl.DataFrame:
 
 @app.command()
 def run(
-    use_fixture: bool = typer.Option(False, help="Use small fixture instead of fetching"),
+    use_fixture: bool = typer.Option(False, help="Use small synthetic fixture instead of fetching"),
     use_synthetic_year: bool = typer.Option(
         False, help="Use 1-year synthetic fixture (no network; not default)"
     ),

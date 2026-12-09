@@ -214,6 +214,7 @@ data/
 *.json
 
 # Keep tracked fixtures
+!src/liq/examples/data/
 !src/liq/examples/data/**
 
 # macOS finder junk

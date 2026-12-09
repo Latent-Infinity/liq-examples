@@ -35,7 +35,8 @@ uv run ty check src tests
 
 ### BTC_USDT Examples
 
-Uses Binance public data (no auth required) or a small fixture:
+Uses Binance public data (no auth required) or deterministic synthetic fixtures.
+Both fixture options generate artificial prices and are not historical market data:
 ```bash
 # From repo root
 cd quant/liq-examples
